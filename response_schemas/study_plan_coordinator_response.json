@@ -1,0 +1,132 @@
+{
+  "agent_name": "Study Plan Coordinator",
+  "agent_id": "6999650b0fc64800c899bc78",
+  "description": "Coordinates material analysis, schedule building, and resource discovery; aggregates into a unified study plan",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "study_plan_summary": "string",
+    "materials_analysis": {
+      "materials": [
+        {
+          "title": "string",
+          "type": "string",
+          "subject": "string",
+          "key_concepts": [
+            "string"
+          ],
+          "difficulty": "number",
+          "estimated_hours": "number",
+          "deadline": "string",
+          "priority": "string"
+        }
+      ],
+      "total_study_hours": "number",
+      "topic_clusters": [
+        {
+          "cluster_name": "string",
+          "topics": [
+            "string"
+          ]
+        }
+      ]
+    },
+    "weekly_schedule": [
+      {
+        "day": "string",
+        "sessions": [
+          {
+            "start_time": "string",
+            "end_time": "string",
+            "topic": "string",
+            "subject": "string",
+            "session_type": "string",
+            "difficulty": "number",
+            "priority": "string"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "topic": "string",
+        "title": "string",
+        "url": "string",
+        "type": "string",
+        "source": "string",
+        "description": "string"
+      }
+    ],
+    "total_sessions": "number",
+    "total_study_hours": "number",
+    "urgent_items": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "study_plan_summary": "sample string",
+    "materials_analysis": {
+      "materials": [
+        {
+          "title": "sample string",
+          "type": "sample string",
+          "subject": "sample string",
+          "key_concepts": [
+            "sample string"
+          ],
+          "difficulty": 0,
+          "estimated_hours": 0,
+          "deadline": "sample string",
+          "priority": "sample string"
+        }
+      ],
+      "total_study_hours": 0,
+      "topic_clusters": [
+        {
+          "cluster_name": "sample string",
+          "topics": [
+            "sample string"
+          ]
+        }
+      ]
+    },
+    "weekly_schedule": [
+      {
+        "day": "sample string",
+        "sessions": [
+          {
+            "start_time": "sample string",
+            "end_time": "sample string",
+            "topic": "sample string",
+            "subject": "sample string",
+            "session_type": "sample string",
+            "difficulty": 0,
+            "priority": "sample string"
+          }
+        ]
+      }
+    ],
+    "resources": [
+      {
+        "topic": "sample string",
+        "title": "sample string",
+        "url": "sample string",
+        "type": "sample string",
+        "source": "sample string",
+        "description": "sample string"
+      }
+    ],
+    "total_sessions": 0,
+    "total_study_hours": 0,
+    "urgent_items": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}

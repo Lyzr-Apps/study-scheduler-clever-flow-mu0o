@@ -1,0 +1,72 @@
+{
+  "agent_name": "Progress Tracker Agent",
+  "agent_id": "69996549a63b170a3b8171a9",
+  "description": "Analyzes completed vs. pending study tasks, provides progress summaries, motivational insights, and suggests schedule adjustments",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_completion": "number",
+    "subject_progress": [
+      {
+        "subject": "string",
+        "completed": "number",
+        "total": "number",
+        "percentage": "number",
+        "status": "string"
+      }
+    ],
+    "study_streak": "number",
+    "at_risk_deadlines": [
+      {
+        "subject": "string",
+        "deadline": "string",
+        "completion_percentage": "number",
+        "sessions_remaining": "number",
+        "risk_level": "string"
+      }
+    ],
+    "insights": "string",
+    "motivational_message": "string",
+    "schedule_adjustments": [
+      {
+        "action": "string",
+        "subject": "string",
+        "reason": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "overall_completion": 0,
+    "subject_progress": [
+      {
+        "subject": "sample string",
+        "completed": 0,
+        "total": 0,
+        "percentage": 0,
+        "status": "sample string"
+      }
+    ],
+    "study_streak": 0,
+    "at_risk_deadlines": [
+      {
+        "subject": "sample string",
+        "deadline": "sample string",
+        "completion_percentage": 0,
+        "sessions_remaining": 0,
+        "risk_level": "sample string"
+      }
+    ],
+    "insights": "sample string",
+    "motivational_message": "sample string",
+    "schedule_adjustments": [
+      {
+        "action": "sample string",
+        "subject": "sample string",
+        "reason": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

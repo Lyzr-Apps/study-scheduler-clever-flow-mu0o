@@ -1,0 +1,54 @@
+{
+  "agent_name": "Calendar & Notification Agent",
+  "agent_id": "699965351b86f70befdb2455",
+  "description": "Blocks generated study sessions in Google Calendar and sends study reminders via Microsoft Teams",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "calendar_sync": {
+      "events_created": "number",
+      "calendar_name": "string",
+      "events": [
+        {
+          "title": "string",
+          "date": "string",
+          "start_time": "string",
+          "end_time": "string",
+          "status": "string"
+        }
+      ]
+    },
+    "teams_notification": {
+      "messages_sent": "number",
+      "channel_name": "string",
+      "team_name": "string",
+      "status": "string"
+    },
+    "summary": "string",
+    "success": "boolean"
+  },
+  "example_response": {
+    "calendar_sync": {
+      "events_created": 0,
+      "calendar_name": "sample string",
+      "events": [
+        {
+          "title": "sample string",
+          "date": "sample string",
+          "start_time": "sample string",
+          "end_time": "sample string",
+          "status": "sample string"
+        }
+      ]
+    },
+    "teams_notification": {
+      "messages_sent": 0,
+      "channel_name": "sample string",
+      "team_name": "sample string",
+      "status": "sample string"
+    },
+    "summary": "sample string",
+    "success": false
+  }
+}

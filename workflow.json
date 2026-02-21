@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "Study Materials Upload",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Study Plan Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6999650b0fc64800c899bc78"
+    },
+    {
+      "id": "material_analyzer",
+      "type": "Agent",
+      "label": "Material Analyzer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699964d4e3502b03b1c6dfbc"
+    },
+    {
+      "id": "schedule_builder",
+      "type": "Agent",
+      "label": "Schedule Builder Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699964e4730bbd74d53e8b6d"
+    },
+    {
+      "id": "resource_scout",
+      "type": "Agent",
+      "label": "Resource Scout Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699964f3a63b170a3b817191"
+    },
+    {
+      "id": "calendar_notification",
+      "type": "Agent",
+      "label": "Calendar & Notification Agent",
+      "nodeCategory": "agent",
+      "agent_id": "699965351b86f70befdb2455"
+    },
+    {
+      "id": "progress_tracker",
+      "type": "Agent",
+      "label": "Progress Tracker Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69996549a63b170a3b8171a9"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Study Plan Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "manager_agent" },
+    { "source": "manager_agent", "target": "material_analyzer" },
+    { "source": "manager_agent", "target": "schedule_builder" },
+    { "source": "manager_agent", "target": "resource_scout" },
+    { "source": "manager_agent", "target": "calendar_notification" },
+    { "source": "calendar_notification", "target": "progress_tracker" },
+    { "source": "progress_tracker", "target": "output_node" }
+  ]
+}
